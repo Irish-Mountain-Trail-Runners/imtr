@@ -1,5 +1,11 @@
 const galleries = [
     {
+      title: "November 11th, 6k",
+      description: "Another strong training run out on the trails with the crew, and the weather couldn't have been better for it. ​Everyone looking really strong on the climbs💪 and as usual the chats were 👌 Brilliant work by everyone 👏 Next stop, Run the Line.😁 ​ #irishmountaintrailrunners #IMTR #clubrun #midweekrun #consistencyiskey",
+      folder: "November 11th",
+      images: 20,
+    },
+    {
       title: "Saturday November 7th Cruagh/Tibradden💪",
       description: "Another fantastic morning out on the trails for our crew! ☀️ From the 4k right through to the 17k, it's brilliant to see everyone getting out, putting in the work and making amazing progress. Everyone has their own goals and pace, but what makes this club special is the encouragement, support and great chats along the way. Week after week, we're getting stronger, building confidence and enjoying every step of the journey. Great people, great trails and plenty of craic.👌 Super running by everyone. Well done gang #irishmountaintrailrunners #IMTR #bestcrew #progressingtogether #consistencyiskey",
       folder: "7th November",
