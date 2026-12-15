@@ -1,5 +1,11 @@
 const galleries = [
     {
+      title: "Wednesday 18th November, 6k",
+      description: "There's something special about getting out on the trails midweek, especially when the conditions are as good as this. 👌 ​Some amazing views on our winter route, with a few decent climbs thrown in to keep us on our toes! 😅 ​Plenty of effort on the hills, plenty of laughs along the way, and, as always, great company from start to finish. ​Brilliant work from everyone! 💪 Well done gang! 👏 #irishmountaintrailrunners #IMTR #midweek6k #clubrun #consistencyiskey",
+      folder: "18th Nov",
+      images: 20,
+    },
+    {
       title: "Run the Line 2026",
       description: "Run the Line 2026👌 Our crew were out in force once again to support Dublin-Wicklow Mountain Rescue Team 👏. Always one of our favourite runs of the year. Amazing running from all our gang across both distances and as usual they brought the noise and support to the finishline. Congratulations to everyone, a really well organised event from start to finish 👏👏. See you next year 😁. #irishmountaintrailrunners #IMTR #runtheline #bestcrew #believeandachieve",
       folder: "RTL",
